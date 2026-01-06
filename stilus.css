@@ -28,6 +28,7 @@ aside{
     grid-area: as;
     background-image: url('minecraft/kepek/wool.png');
     border: 3px solid black;
+    box-shadow:  10px 10px 0px 0px #000000;
     padding: 20px;
     max-width: 220px;
     width: 100%;
@@ -37,6 +38,9 @@ aside{
 
 aside ul{
     list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
 }
 
 aside ul li{
@@ -53,6 +57,7 @@ nav{
     grid-area: n;
     background-color: green;
     border: 3px solid black;
+    box-shadow:  10px 10px 0px 0px #000000;
     padding: 20px;
     margin-right: 2%;
 }
@@ -73,6 +78,7 @@ article{
     grid-area: ar;
     background-image: url('minecraft/kepek/wool.png');
     border: 3px solid black;
+    box-shadow:  10px 10px 0px 0px #000000;
     padding: 20px;
     margin-right: 3%;
 }
