@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-image:url('minecraft/kepek/overworld/dirt.png');
+    background-repeat: repeat;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 4fr 2fr;
+    grid-template-areas: 
+    "h h h"
+    "as n n"
+    "as ar ar"
+    "f f f";
+    gap: 25px;
+}
+
+header{
+    grid-area: h;
+}
+
+aside{
+    grid-area: as;
+    background-image: url('minecraft/kepek/wool.png');
+    border: 3px solid black;
+    padding: 20px;
+    max-width: 220px;
+    width: 100%;
+    margin-left: 10%;
+    text-align: left;
+}
+
+aside ul{
+    list-style: none;
+}
+
+aside ul li{
+    margin-bottom: 10px;
+}
+
+aside a{
+    text-decoration: none;
+    background-color: rgb(146, 144, 144);
+    font-size: large;
+}
+
+nav{
+    grid-area: n;
+    background-color: green;
+    border: 3px solid black;
+    padding: 20px;
+    margin-right: 2%;
+}
+
+nav ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav a{
+    padding: 15px ;
+    text-decoration: none;
+    color:white;
+}
+
+article{
+    grid-area: ar;
+    background-image: url('minecraft/kepek/wool.png');
+    border: 3px solid black;
+    padding: 20px;
+    margin-right: 3%;
+}
+
+footer{
+    grid-area: f;
+}
